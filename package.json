@@ -61,7 +61,7 @@
     "eslint-config-prettier": "10.1.9",
     "eslint-plugin-vue": "10.13.0",
     "globals": "17.15.0",
-    "jsdom": "30.0.1",
+    "jsdom": "31.0.1",
     "prettier": "3.10.2",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
